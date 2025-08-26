@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css"></link>
+    <title>Employee Attendance page</title>
+</head>
+<body>
+    <h2>Employee Attendance</h2>
+
+    <label for="empid">Enter Id : </label>
+    <input id="empid" placeholder="Enter your Id">
+    <label for="empname">Enter your name : </label>
+    <input id="empname" placeholder="Enter your name">
+
+    <div id="buttons">
+        <button onclick="checkIn()">Check In</button>
+        <button onclick="checkOut()"> Check Out</button>
+    </div>
+
+    <div id="log">
+        <h3>Log List</h3>
+        <ul id="loglist">
+
+        </ul>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
